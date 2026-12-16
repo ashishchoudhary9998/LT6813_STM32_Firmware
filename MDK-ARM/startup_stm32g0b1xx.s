@@ -1,6 +1,6 @@
 ;******************************************************************************
 ;* File Name          : startup_stm32g0b1xx.s
-;* Author             : MCD Application Team
+;* Author             : 
 ;* Description        : STM32G0b1xx devices vector table for MDK-ARM toolchain.
 ;*                      This module performs:
 ;*                      - Set the initial SP
@@ -12,14 +12,14 @@
 ;*                      priority is Privileged, and the Stack is set to Main.
 ;* <<< Use Configuration Wizard in Context Menu >>>
 ;******************************************************************************
-;* @attention
 ;*
-;* Copyright (c) 2018-2021 STMicroelectronics.
-;* All rights reserved.
 ;*
-;* This software is licensed under terms that can be found in the LICENSE file
-;* in the root directory of this software component.
-;* If no LICENSE file comes with this software, it is provided AS-IS.
+;* 
+;* 
+;*
+;* 
+;* 
+;* 
 ;*
 ;******************************************************************************
 ; Amount of memory (in bytes) allocated for Stack
