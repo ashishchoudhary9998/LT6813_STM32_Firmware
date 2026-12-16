@@ -7,7 +7,7 @@ ARM Macro Assembler    Page 1
     1 00000000         ;*******************************************************
                        ***********************
     2 00000000         ;* File Name          : startup_stm32g0b1xx.s
-    3 00000000         ;* Author             : MCD Application Team
+    3 00000000         ;* 
     4 00000000         ;* Description        : STM32G0b1xx devices vector table
                         for MDK-ARM toolchain.
     5 00000000         ;*                      This module performs:
@@ -21,21 +21,21 @@ ARM Macro Assembler    Page 1
    10 00000000         ;*                        calls main()).
    11 00000000         ;*                      After Reset the CortexM0 process
                        or is in Thread mode,
-   12 00000000         ;*                      priority is Privileged, and the 
-                       Stack is set to Main.
+   12 00000000         ;*                      
+                    
    13 00000000         ;* <<< Use Configuration Wizard in Context Menu >>>
    14 00000000         ;*******************************************************
                        ***********************
    15 00000000         ;* @attention
    16 00000000         ;*
-   17 00000000         ;* Copyright (c) 2018-2021 STMicroelectronics.
-   18 00000000         ;* All rights reserved.
+   17 00000000         ;* 
+   18 00000000         ;* 
    19 00000000         ;*
-   20 00000000         ;* This software is licensed under terms that can be fou
-                       nd in the LICENSE file
-   21 00000000         ;* in the root directory of this software component.
-   22 00000000         ;* If no LICENSE file comes with this software, it is pr
-                       ovided AS-IS.
+   20 00000000         ;* 
+                       
+   21 00000000         ;* 
+   22 00000000         ;* 
+                    
    23 00000000         ;*
    24 00000000         ;*******************************************************
                        ***********************
